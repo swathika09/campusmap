@@ -1,68 +1,105 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
+
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
     <title>GCT Interactive Campus Map</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
+    <!-- Header -->
     <header>
-        <h1>GOVERNMENT COLLEGE OF TECHNOLOGY</h1>
-        <p>Interactive Campus Navigation</p>
+        <h1>Government College of Technology</h1>
+        <p>Interactive Campus Navigation System</p>
     </header>
 
+    <!-- Main Section -->
     <main class="container">
 
         <h2>Explore Our Campus</h2>
-        <p>Click on any marked location to explore it.</p>
 
+        <p class="description">
+            Click on the location icons to explore
+            different facilities in our college.
+        </p>
+
+        <!-- Campus Map -->
         <div class="map-container">
 
             <img src="image.jpeg"
-                 alt="GCT Campus Satellite Map"
-                 usemap="#campusmap"
-                 width="900"
-                 height="600">
+                 alt="GCT Campus Map"
+                 class="campus-map">
 
-            <map name="campusmap">
+            <!-- Library Location -->
+            <a href="library.html"
+               class="location-pin library">
 
-                <!-- Library -->
-                <area shape="rect"
-                      coords="100,100,280,230"
-                      href="library.html"
-                      alt="Library"
-                      title="Library">
+                <span class="pin-icon">📍</span>
+                <span class="location-name">Library</span>
 
-                <!-- Laboratory -->
-                <area shape="rect"
-                      coords="350,150,530,280"
-                      href="laboratory.html"
-                      alt="Laboratory"
-                      title="Laboratory">
+            </a>
 
-                <!-- Canteen -->
-                <area shape="rect"
-                      coords="600,320,800,470"
-                      href="canteen.html"
-                      alt="Canteen"
-                      title="Canteen">
+            <!-- Laboratory Location -->
+            <a href="laboratory.html"
+               class="location-pin laboratory">
 
-            </map>
+                <span class="pin-icon">📍</span>
+                <span class="location-name">Laboratory</span>
+
+            </a>
+
+            <!-- Canteen Location -->
+            <a href="canteen.html"
+               class="location-pin canteen">
+
+                <span class="pin-icon">📍</span>
+                <span class="location-name">Canteen</span>
+
+            </a>
 
         </div>
 
-        <div class="legend">
-            <span>📚 Library</span>
-            <span>🔬 Laboratory</span>
-            <span>🍽 Canteen</span>
-        </div>
+        <!-- Location Information -->
+        <section class="locations">
+
+            <h2>Campus Facilities</h2>
+
+            <div class="location-cards">
+
+                <a href="library.html" class="card">
+                    <h3>📚 Library</h3>
+                    <p>Explore the college library.</p>
+                </a>
+
+                <a href="laboratory.html" class="card">
+                    <h3>🔬 Laboratory</h3>
+                    <p>Explore laboratory facilities.</p>
+                </a>
+
+                <a href="canteen.html" class="card">
+                    <h3>🍽 Canteen</h3>
+                    <p>Explore the college canteen.</p>
+                </a>
+
+            </div>
+
+        </section>
 
     </main>
 
+    <!-- Footer -->
     <footer>
-        <p>© 2026 Government College of Technology, Coimbatore</p>
+        <p>
+            © 2026 Government College of Technology,
+            Coimbatore
+        </p>
     </footer>
 
 </body>
