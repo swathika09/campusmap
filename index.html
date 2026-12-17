@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>GCT Interactive Campus Map</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>GOVERNMENT COLLEGE OF TECHNOLOGY</h1>
+        <p>Interactive Campus Navigation</p>
+    </header>
+
+    <main class="container">
+
+        <h2>Explore Our Campus</h2>
+        <p>Click on any marked location to explore it.</p>
+
+        <div class="map-container">
+
+            <img src="image.jpeg"
+                 alt="GCT Campus Satellite Map"
+                 usemap="#campusmap"
+                 width="900"
+                 height="600">
+
+            <map name="campusmap">
+
+                <!-- Library -->
+                <area shape="rect"
+                      coords="100,100,280,230"
+                      href="library.html"
+                      alt="Library"
+                      title="Library">
+
+                <!-- Laboratory -->
+                <area shape="rect"
+                      coords="350,150,530,280"
+                      href="laboratory.html"
+                      alt="Laboratory"
+                      title="Laboratory">
+
+                <!-- Canteen -->
+                <area shape="rect"
+                      coords="600,320,800,470"
+                      href="canteen.html"
+                      alt="Canteen"
+                      title="Canteen">
+
+            </map>
+
+        </div>
+
+        <div class="legend">
+            <span>📚 Library</span>
+            <span>🔬 Laboratory</span>
+            <span>🍽 Canteen</span>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Government College of Technology, Coimbatore</p>
+    </footer>
+
+</body>
+</html>
